@@ -1,7 +1,7 @@
 Any kind of proposals are always welcome!
 
 ### About Me
-- **AI Engineer**
+- **AI/ML Engineer**
  - **`Email`** : rlaehd62@gmail.com
 
 ### Open Source
